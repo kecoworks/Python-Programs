@@ -58,4 +58,4 @@ while True:
     time.sleep(60)   # update every minute
     # In here 1 Min in Miller is 42 .6 days (1022.7 hrs) in Earth)
     # One sec in Miller is 0.71 day such as 17.04 hrs in Earth)
-    # For Full concept , Refer the notes that i have Attatched.
+    # For Full concept , Refer the notes that i have Attatched in a file format.
