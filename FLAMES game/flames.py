@@ -31,6 +31,6 @@ if result == "M" or result == "L" or result == "A":
     if (g == g1):
         print("Oops, Something Else")
     else :
-        print("Perfect Match")
+        print("Perfect Match, Enjoy!!")
 print("Thank You")
 
