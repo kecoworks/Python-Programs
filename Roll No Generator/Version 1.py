@@ -11,6 +11,7 @@ def section(spl,sem,b):
      return p+spl+q
 
 print("="*15,"KESP INSTITUTIONS LIMITED","="*15)
+print("##Password : kesp123")
 psw = input("Enter Password : ")
 psw = psw.upper()
 
@@ -106,10 +107,10 @@ if psw == "KESP123":
 
           print(df)
 
-          print("\nWant to Generate file name or Manual : ")
-          m = input("\nType YES (or) NO: ")
+          print("\nWant to Generate file name or Manual typing : ")
+          m = input("\nType Y (or) N: ")
           m=m.upper()
-          if m == "YES":
+          if m == "Y":
                outfile = l+" Students"
           else:
                outfile=input("Enter a Name for the Output File :")
