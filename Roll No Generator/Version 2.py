@@ -15,7 +15,7 @@ def section(spl, sem, b):
 while True:
     try:
         print("=" * 15, "KESP INSTITUTIONS LIMITED", "=" * 15)
-
+        print("##Password : kesp123")
         psw = input("Enter Password : ").upper()
 
         if psw != "KESP123":
@@ -147,10 +147,10 @@ while True:
 
         print(df)
 
-        print("\nWant Generated File Name or Manual?")
-        m = input("Type YES or NO : ").upper()
+        print("\nWant Generated File Name or Manual typing?")
+        m = input("Type Y or N : ").upper()
 
-        if m == "YES":
+        if m == "Y":
             outfile = l + " Students"
         else:
             outfile = input("Enter Output File Name : ")
