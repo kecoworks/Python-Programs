@@ -32,5 +32,7 @@ if result == "M" or result == "L" or result == "A":
         print("Oops, Something Else")
     else :
         print("Perfect Match, Enjoy!!")
+else :
+    print("Not a Match")
 print("Thank You")
 
