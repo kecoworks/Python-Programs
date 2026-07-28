@@ -11,11 +11,11 @@ A Python implementation of the classic **FLAMES** relationship game. The program
 - Provides a compatibility message for certain outcomes
 - Simple command-line interface
 
-## 🛠️ Built With
+##  Built With
 
 - Python 3
 
-## 📖 How It Works
+##  How It Works
 
 1. Enter two names.
 2. Enter the gender of both people.
