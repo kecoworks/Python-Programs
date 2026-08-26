@@ -8,7 +8,7 @@ The application continuously calculates how much Earth time has passed since the
 
 The terminal updates automatically every minute, creating a live Miller Planet time tracker.
 
-## ✨ Features
+##  Features
 
 - Real-time Earth clock
 - Earth years elapsed calculation
